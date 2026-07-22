@@ -1,4 +1,4 @@
-package config;
+package test.config;
 
 
 import dev.langchain4j.model.chat.ChatModel;
@@ -16,9 +16,9 @@ public class LangChainConfig {
 
 
         return OpenAiChatModel.builder()
-                .apiKey("xxxxx")
-                .baseUrl("https://ws-j13guz0yiqohx47y.cn-beijing.maas.aliyuncs.com/compatible-mode/v1")
-                .modelName("deepseek-v4-pro")
+                .apiKey("XXXXX")
+                .baseUrl("XXXXX")
+                .modelName("XXXXX")
                 .build();
 
     }
