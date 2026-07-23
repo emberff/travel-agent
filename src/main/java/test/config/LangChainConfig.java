@@ -10,15 +10,25 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class LangChainConfig {
 
+    private final LlmProperties llmProperties;
+
+
+    public LangChainConfig(
+            LlmProperties llmProperties
+    ){
+        this.llmProperties = llmProperties;
+    }
+
 
     @Bean
     public ChatModel chatModel(){
 
 
         return OpenAiChatModel.builder()
-                .apiKey("XXXXX")
-                .baseUrl("XXXXX")
-                .modelName("XXXXX")
+                .apiKey(llmProperties.getApiKey())
+                .baseUrl(llmProperties.getBaseUrl())
+                .modelName(llmProperties.getModel())
+                .temperature(0.7)
                 .build();
 
     }

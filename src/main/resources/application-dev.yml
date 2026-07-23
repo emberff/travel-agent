@@ -1,0 +1,10 @@
+amap:
+  key: dev_amap_key
+
+tavily:
+  key: dev_tavily_key
+
+llm:
+  api-key: your_local_key
+  base-url: endpoint
+  model: your_model_name
