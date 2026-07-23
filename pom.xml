@@ -54,6 +54,7 @@
             <version>${langchain4j.version}</version>
         </dependency>
 
+        <!-- MCP -->
         <dependency>
             <groupId>dev.langchain4j</groupId>
             <artifactId>langchain4j-mcp</artifactId>
