@@ -26,7 +26,7 @@ public class AgentController {
             @RequestParam String message
     ){
 
-        return travelAgent.travelChat(message);
+        return travelAgent.travelChat("001", message);
 
     }
 

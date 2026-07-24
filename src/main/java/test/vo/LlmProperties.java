@@ -1,4 +1,4 @@
-package test.config;
+package test.vo;
 
 
 import lombok.Data;

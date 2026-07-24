@@ -8,3 +8,10 @@ llm:
   api-key: your_local_key
   base-url: endpoint
   model: your_model_name
+
+spring:
+
+  data:
+    redis:
+      host: host
+      port: 6379
