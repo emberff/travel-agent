@@ -1,4 +1,4 @@
-package test.vo;
+package test.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

@@ -7,6 +7,7 @@ import dev.langchain4j.service.tool.ToolProvider;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import test.agent.planner.TravelAgent;
 import test.memory.TravelMemoryProvider;
 
 @Configuration
@@ -16,7 +17,7 @@ public class TravelAgentConfig {
     private final TravelMemoryProvider memoryProvider;
 
     @Bean
-    public test.agent.planner.TravelAgent travelAgent(
+    public TravelAgent travelAgent(
             ChatModel chatModel, ToolProvider mcpToolProvider
     ){
 

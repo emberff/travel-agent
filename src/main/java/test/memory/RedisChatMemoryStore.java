@@ -7,7 +7,7 @@ import dev.langchain4j.store.memory.chat.ChatMemoryStore;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Component;
-import test.vo.MemoryMessage;
+import test.dto.MemoryMessage;
 
 import java.util.List;
 import java.util.Objects;
