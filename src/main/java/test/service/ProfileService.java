@@ -1,6 +1,6 @@
 package test.service;
 
-import lombok.RequiredArgsConstructor;
+import jakarta.annotation.Resource;
 import org.springframework.stereotype.Service;
 import test.agent.planner.ProfileAgent;
 import test.dto.UserProfilePatchDTO;
@@ -8,17 +8,16 @@ import test.entity.UserProfile;
 import test.utils.UserProfileConverter;
 
 @Service
-@RequiredArgsConstructor
 public class ProfileService {
 
+    @Resource
+    private ProfileAgent profileAgent;
 
-    private final ProfileAgent profileAgent;
+    @Resource
+    private UserProfileService userProfileService;
 
-
-    private final UserProfileService userProfileService;
-
-
-    private final UserProfileConverter converter;
+    @Resource
+    private UserProfileConverter converter;
 
 
 

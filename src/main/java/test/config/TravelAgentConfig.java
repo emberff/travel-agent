@@ -24,7 +24,7 @@ public class TravelAgentConfig {
 
         return AiServices.builder(test.agent.planner.TravelAgent.class)
                 .chatModel(chatModel)
-                .toolProvider(mcpToolProvider)
+//                .toolProvider(mcpToolProvider)
                 .chatMemoryProvider(memoryProvider)
                 .build();
 

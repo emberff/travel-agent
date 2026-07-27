@@ -7,6 +7,8 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import test.dto.LlmProperties;
 
+import java.time.Duration;
+
 
 @Configuration
 public class LangChainConfig {
@@ -29,6 +31,7 @@ public class LangChainConfig {
                 .apiKey(llmProperties.getApiKey())
                 .baseUrl(llmProperties.getBaseUrl())
                 .modelName(llmProperties.getModel())
+                .timeout(Duration.ofSeconds(120))
                 .temperature(0.7)
                 .build();
 

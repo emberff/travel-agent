@@ -38,13 +38,17 @@ public class UserProfileServiceImpl
     ) {
 
 
-        UserProfile oldProfile =
-                getByUserId(userId);
+        UserProfile old =
+                lambdaQuery()
+                        .eq(
+                                UserProfile::getUserId,
+                                userId
+                        )
+                        .one();
 
 
 
-        // 新用户
-        if (oldProfile == null) {
+        if(old == null){
 
             profile.setUserId(userId);
 
@@ -55,18 +59,15 @@ public class UserProfileServiceImpl
 
 
 
-        /*
-         * 只复制非null字段
-         */
         BeanUtil.copyProperties(
                 profile,
-                oldProfile,
+                old,
                 CopyOptions.create()
                         .setIgnoreNullValue(true)
         );
 
 
-        updateById(oldProfile);
+        updateById(old);
 
     }
 
